@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "tpm2-tools",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "5.7-1",
+        "old": "5.7-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "tpm2-tools",
+        "old": "tpm2-tools"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "5.7",
+        "old": "5.7"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "tpm2-tools-5.7.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e",
+      "exists_in_core": true,
+      "new_sha256": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e",
+      "old_lock_sha256": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e"
+    },
+    "spec_file": "tpm2-tools.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "tpm2-tools",
+  "run_id": "20260427T175349Z"
+}

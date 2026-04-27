@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tpm2-software/tpm2-tools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "tpm2-tools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tpm2-tools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8a6730367a8d450c9958f747476977ef24b09f0f19b5641447ebb6035ee40316"
+        }
+      ],
+      "purl": "pkg:rpm/tpm2-tools@5.7-1",
+      "type": "library",
+      "version": "5.7-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3810d36b5079256f4f2f7ce552e22213d43b1031c131538df8a2dbc3c570983a"
+        }
+      ],
+      "name": "tpm2-tools-5.7.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/tpm2-software/tpm2-tools/releases/download/5.7/tpm2-tools-5.7.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "tpm2-tools-5.7.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/tpm2-software/tpm2-tools"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "tpm2-tools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tpm2-tools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8a6730367a8d450c9958f747476977ef24b09f0f19b5641447ebb6035ee40316"
+        }
+      ],
+      "purl": "pkg:rpm/tpm2-tools@5.7-1",
+      "type": "library",
+      "version": "5.7-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

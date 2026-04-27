@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "tpm2-tools-5.7.tar.gz",
+      "gost12": "072cd11e401294eeac16cf7dea242991f5053b44a670b1b8e48167909d1c1d16",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "tpm2-tools-5.7.tar.gz",
+      "remote_url": "https://github.com/tpm2-software/tpm2-tools/releases/download/5.7/tpm2-tools-5.7.tar.gz",
+      "sha256": "3810d36b5079256f4f2f7ce552e22213d43b1031c131538df8a2dbc3c570983a",
+      "size": 1339035,
+      "token": "https://github.com/tpm2-software/tpm2-tools/releases/download/5.7/tpm2-tools-5.7.tar.gz",
+      "wanted": "tpm2-tools-5.7.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "tpm2-tools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.7-1",
+    "name": "tpm2-tools",
+    "release": "1",
+    "version": "5.7"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "tpm2-tools.spec",
+    "gost12": "a604a813d22bd2229315d99a41a323ff40b4b216d9fe8aff766676271cfb7846",
+    "preprocessed_sha256": "bc84c5bf7272f57693c1c5336da46446af5654ae1af0782f12aed401e69d90be",
+    "sha256": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e"
+  }
+}

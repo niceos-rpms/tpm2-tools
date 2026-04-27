@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:tpm2-software:tpm2-tools:*:*:*:*:*:*:*:*",
+      "reason": "github tpm2-software/tpm2-tools"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tpm2-tools:tpm2-tools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "curl-devel",
+      "gcc",
+      "libtool",
+      "make",
+      "openssl-devel",
+      "pkgconfig",
+      "tpm2-tss-devel"
+    ],
+    "Requires": [
+      "curl",
+      "openssl",
+      "tpm2-tss"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tpm2-tools@5.7-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8a6730367a8d450c9958f747476977ef24b09f0f19b5641447ebb6035ee40316",
+  "metadata_format": 2,
+  "package_dir": "tpm2-tools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tpm2-tools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "tpm2-tools-5.7.tar.gz",
+        "gost12": "072cd11e401294eeac16cf7dea242991f5053b44a670b1b8e48167909d1c1d16",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "tpm2-tools-5.7.tar.gz",
+        "remote_url": "https://github.com/tpm2-software/tpm2-tools/releases/download/5.7/tpm2-tools-5.7.tar.gz",
+        "sha256": "3810d36b5079256f4f2f7ce552e22213d43b1031c131538df8a2dbc3c570983a",
+        "size": 1339035,
+        "token": "https://github.com/tpm2-software/tpm2-tools/releases/download/5.7/tpm2-tools-5.7.tar.gz",
+        "wanted": "tpm2-tools-5.7.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.7-1",
+    "gost12": "a604a813d22bd2229315d99a41a323ff40b4b216d9fe8aff766676271cfb7846",
+    "license": "BSD-2-Clause",
+    "name_tag": "tpm2-tools",
+    "preprocessed_sha256": "bc84c5bf7272f57693c1c5336da46446af5654ae1af0782f12aed401e69d90be",
+    "release": "1",
+    "sha256": "9e3f9820f8a5b888bbc25d154570574241a3b2a9243e6b0981cfef30ddf4695e",
+    "summary": "A set of utilities for working with TPM 2.0",
+    "url": "https://github.com/tpm2-software/tpm2-tools",
+    "version": "5.7"
+  },
+  "upstream_hints": {
+    "github": [
+      "tpm2-software/tpm2-tools"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
